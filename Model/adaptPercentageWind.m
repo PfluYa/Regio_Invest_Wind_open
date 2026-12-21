@@ -26,7 +26,7 @@ relativeWind_BWE = applyCorrection(baseTable, [
 % --- UB21 scenario ---
 relativeWind_UB21 = applyCorrection(baseTable, [
     0.005, 0.007, 0.000, 0.008, 0.008, 0.002, 0.018, 0.002, ...
-    0.010, 0.010, 0.015, 0.018, 0.002, 0.008, 0.020, 0.030]);
+    0.010, 0.010, 0.015, 0.018, 0.002, 0.008, 0.020, 0.0030]);
 
 end
 
