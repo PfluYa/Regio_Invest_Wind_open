@@ -107,7 +107,7 @@ run(fullfile(repoPath, 'Model', 'plot_allocation_comparison.m'));
 run(fullfile(repoPath, 'Model', 'plot_reference_yield_schedule.m'));
 run(fullfile(repoPath, 'Model', 'plot_ref_yield_diff.m'));
 run(fullfile(repoPath, 'Model', 'plot_capacity_vs_energy_based_refYield.m'));
-run(fullfile(repoPath, 'Model', 'plot_probability_vs_npv_producer_surplus.m'));
+run(fullfile(repoPath, 'Model', 'plot_producer_surplus.m'));
 
 
 %% ------------------------------------------------------------------------
